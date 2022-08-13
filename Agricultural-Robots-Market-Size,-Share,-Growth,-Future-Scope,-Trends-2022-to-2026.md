@@ -1,6 +1,6 @@
 Market Research Engine (MRE) expects that the market for agricultural robots will develop rapidly in the next 5 years, as compared with the previous 5 years, while providing significant market opportunities to various market participants. MRE anticipates that the overall agricultural robot market will reach $3 billion by the end of 2015. The market is anticipated to maintain a healthy growth rate and will reach $16.8 billion by the end of 2020. MRE forecasts that the market will continue its momentum further to reach $75 billion by 2025. 
 
-The [agricultural robots market](https://www.marketresearchengine.com/reportdetails/agricultural-robots-market-analysis Segmentation of this Report) is anticipated to maintain a healthy growth rate and will reach $16.8 billion by the end of 2022. MRE forecasts that the market will continue its momentum further to reach $102 billion by 2027.
+The [agricultural robots market](https://www.marketresearchengine.com/reportdetails/agricultural-robots-market-analysis) is anticipated to maintain a healthy growth rate and will reach $16.8 billion by the end of 2022. MRE forecasts that the market will continue its momentum further to reach $102 billion by 2027.
 
 Browse Full Report here: https://www.marketresearchengine.com/reportdetails/agricultural-robots-market-analysis
 Segmentation of this Report:
